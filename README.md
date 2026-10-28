@@ -1,3 +1,17 @@
+[!WARNING]
+**This repository is deprecated and no longer maintained.**
+It has been superseded by [concordance990](https://nonprofit-open-data-collective.github.io/concordance990/),
+which should be used for all new work. For details see: 
+
+- [990/990EZ panel data dictionary](https://nonprofit-open-data-collective.github.io/concordance990/articles/data-dictionary-990.html)
+- [990PF private foundations panel data dictionary](https://nonprofit-open-data-collective.github.io/concordance990/articles/data-dictionary-990pf.html)
+- [accessing the concordance through the R package](https://nonprofit-open-data-collective.github.io/concordance990/index.html)
+- [downloading pre-built data tables with panel990](https://nonprofit-open-data-collective.github.io/panel990/articles/getting-started.html)
+- [preview or download the CSV version](https://nonprofit-open-data-collective.github.io/concordance990/articles/concordance-csv.html)
+- [development news](https://nonprofit-open-data-collective.github.io/concordance990/news/index.html) for details.
+
+This repo is preserved for reference and reproducibility of prior work only. No further updates will be made.
+
 # IRS Efile Master Concordance File
 
 The Master Concordance File, available in CSV version in this repository, defines standards and provides documentation necessary to build structured databases from the IRS E-File XML files posted on AWS.
